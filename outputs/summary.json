@@ -1,0 +1,126 @@
+[
+  {
+    "video_name": "video1.mp4",
+    "fps": 30.0,
+    "frame_count": 453,
+    "num_hits": 1,
+    "signal_counts": {
+      "trajectory": 49,
+      "swing": 9,
+      "audio": 4
+    },
+    "observed_shuttle_ratio": 0.9934,
+    "hits": [
+      {
+        "frame": 403,
+        "timestamp_sec": 13.433,
+        "evidence": "trajectory+swing+audio",
+        "confidence": 0.845,
+        "nearest_trajectory_frame": 403,
+        "nearest_swing_frame": 401,
+        "nearest_audio_frame": 406
+      }
+    ]
+  },
+  {
+    "video_name": "video2.mp4",
+    "fps": 30.0,
+    "frame_count": 323,
+    "num_hits": 1,
+    "signal_counts": {
+      "trajectory": 33,
+      "swing": 7,
+      "audio": 5
+    },
+    "observed_shuttle_ratio": 0.9876,
+    "hits": [
+      {
+        "frame": 227,
+        "timestamp_sec": 7.567,
+        "evidence": "trajectory+swing+audio",
+        "confidence": 0.7578,
+        "nearest_trajectory_frame": 227,
+        "nearest_swing_frame": 226,
+        "nearest_audio_frame": 228
+      }
+    ]
+  },
+  {
+    "video_name": "video3.mp4",
+    "fps": 30.0,
+    "frame_count": 114,
+    "num_hits": 1,
+    "signal_counts": {
+      "trajectory": 17,
+      "swing": 11,
+      "audio": 4
+    },
+    "observed_shuttle_ratio": 0.9912,
+    "hits": [
+      {
+        "frame": 89,
+        "timestamp_sec": 2.967,
+        "evidence": "trajectory+swing+audio",
+        "confidence": 0.918,
+        "nearest_trajectory_frame": 89,
+        "nearest_swing_frame": 89,
+        "nearest_audio_frame": 92
+      }
+    ]
+  },
+  {
+    "video_name": "video4.mp4",
+    "fps": 30.0,
+    "frame_count": 91,
+    "num_hits": 1,
+    "signal_counts": {
+      "trajectory": 10,
+      "swing": 8,
+      "audio": 3
+    },
+    "observed_shuttle_ratio": 0.989,
+    "hits": [
+      {
+        "frame": 71,
+        "timestamp_sec": 2.367,
+        "evidence": "trajectory+swing",
+        "confidence": 0.7641,
+        "nearest_trajectory_frame": 71,
+        "nearest_swing_frame": 71,
+        "nearest_audio_frame": null
+      }
+    ]
+  },
+  {
+    "video_name": "video5.mp4",
+    "fps": 30.0,
+    "frame_count": 180,
+    "num_hits": 2,
+    "signal_counts": {
+      "trajectory": 29,
+      "swing": 18,
+      "audio": 7
+    },
+    "observed_shuttle_ratio": 0.9944,
+    "hits": [
+      {
+        "frame": 87,
+        "timestamp_sec": 2.9,
+        "evidence": "trajectory+swing+audio",
+        "confidence": 0.7995,
+        "nearest_trajectory_frame": 87,
+        "nearest_swing_frame": 87,
+        "nearest_audio_frame": 91
+      },
+      {
+        "frame": 123,
+        "timestamp_sec": 4.1,
+        "evidence": "trajectory+swing+audio",
+        "confidence": 0.7778,
+        "nearest_trajectory_frame": 123,
+        "nearest_swing_frame": 123,
+        "nearest_audio_frame": 120
+      }
+    ]
+  }
+]

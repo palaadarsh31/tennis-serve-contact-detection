@@ -1,0 +1,21 @@
+# Videos — private content, not redistributed
+videos/
+
+# Old output versions
+outputs_v*/
+
+# YOLO model weights — downloaded automatically on first run
+*.pt
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
