@@ -1,0 +1,2 @@
+video_name,video_path,hit_index,hit_frame,hit_timestamp_sec,evidence,confidence,nearest_racket_frame,nearest_swing_frame,nearest_audio_frame
+video1.mp4,C:\Users\adars\Downloads\badminton_project\videos\video1.mp4,1,405,13.5,racket+swing+audio,0.8696,405,401,406

@@ -1,7 +1,7 @@
-video_name,video_path,hit_index,hit_frame,hit_timestamp_sec,evidence,confidence,nearest_trajectory_frame,nearest_swing_frame,nearest_audio_frame
-video1.mp4,C:\Users\adars\Downloads\badminton_project\videos\video1.mp4,1,403,13.433,trajectory+swing+audio,0.845,403,401,406
-video2.mp4,C:\Users\adars\Downloads\badminton_project\videos\video2.mp4,1,227,7.567,trajectory+swing+audio,0.7578,227,226,228
-video3.mp4,C:\Users\adars\Downloads\badminton_project\videos\video3.mp4,1,89,2.967,trajectory+swing+audio,0.918,89,89,92
-video4.mp4,C:\Users\adars\Downloads\badminton_project\videos\video4.mp4,1,71,2.367,trajectory+swing,0.7641,71,71,
-video5.mp4,C:\Users\adars\Downloads\badminton_project\videos\video5.mp4,1,87,2.9,trajectory+swing+audio,0.7995,87,87,91
-video5.mp4,C:\Users\adars\Downloads\badminton_project\videos\video5.mp4,2,123,4.1,trajectory+swing+audio,0.7778,123,123,120
+video_name,video_path,hit_index,hit_frame,hit_timestamp_sec,evidence,confidence,nearest_racket_frame,nearest_swing_frame,nearest_audio_frame
+video1.mp4,C:\Users\adars\Downloads\badminton_project\videos\video1.mp4,1,405,13.5,racket+swing+audio,0.8696,405,401,406
+video2.mp4,C:\Users\adars\Downloads\badminton_project\videos\video2.mp4,1,238,7.933,racket+swing,0.8838,238,236,
+video3.mp4,C:\Users\adars\Downloads\badminton_project\videos\video3.mp4,1,93,3.1,racket+swing+audio,0.8787,93,93,92
+video4.mp4,C:\Users\adars\Downloads\badminton_project\videos\video4.mp4,1,68,2.267,racket+swing+audio,0.6807,68,69,64
+video5.mp4,C:\Users\adars\Downloads\badminton_project\videos\video5.mp4,1,90,3.0,racket+swing+audio,0.6487,90,89,91
+video5.mp4,C:\Users\adars\Downloads\badminton_project\videos\video5.mp4,2,118,3.933,racket+swing+audio,0.9587,118,116,120
